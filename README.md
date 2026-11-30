@@ -23,4 +23,4 @@ Implement social distancing detector and mask detector using OpenCV(Python), Dee
 1. Devraj Chatribin
 2. Sarthak Jain
 3. Anubhav Gupta
-4. Pulkit Singh
+4. Pulkit Singh (@pulkitsinghdev)
